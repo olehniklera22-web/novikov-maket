@@ -187,10 +187,9 @@
 .npc-min .npc-name{font-size:clamp(52px,9vw,148px)}
 .npc-min .npc-name .w2{padding-left:9vw}
 .npc-min .npc-tag{margin:clamp(36px,6vh,64px) 0 0 9vw;background:none;box-shadow:none}
-.npc-min .npc-circ{display:inline}
-.npc-min .npc-photo{right:0;top:150px;width:clamp(240px,28vw,420px);transform:none;background:none;padding:0;box-shadow:none}
+.npc-min .npc-photo{right:0;top:150px;width:clamp(280px,38vw,600px);transform:none;background:none;padding:0;box-shadow:none}
 .npc-js.npc-min .npc-photo.npc-up.is-in{transform:none}
-.npc-min .npc-photo img{filter:grayscale(1) contrast(1.02)}
+.npc-min .npc-photo video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#1b1b1d}
 .npc-min .npc-meta{margin:clamp(90px,14vh,150px) 0 0 9vw;max-width:46%}
 /* секции в одну колонку, без полей для карандаша */
 .npc-min .npc-sec{grid-template-columns:1fr}
@@ -198,7 +197,6 @@
 .npc-min .npc-sh h2{font-size:clamp(32px,4.2vw,60px)}
 .npc-min .npc-q a{grid-column:1;margin-left:9vw}
 .npc-min .npc-q blockquote{font-style:normal;font-size:clamp(22px,2.2vw,32px);max-width:34ch}
-.npc-min .npc-q mark{white-space:normal}
 .npc-min .npc-iv{grid-column:1;margin-left:9vw;border-left-width:1px}
 .npc-min .npc-iv a:last-child{border-right:1px solid var(--ink)}
 /* такты: тоньше линии, номер синим, без двойной тактовой черты */
@@ -242,11 +240,11 @@
     <p class="npc-tempo">Andante sostenuto<small>партия режиссёра</small></p>
     <h1 class="npc-name npc-up"><span>Сергей</span><span class="w2">Новиков</span></h1>
 
-    <p class="npc-tag npc-up">Режиссура как исследование <span class="npc-circ">партитуры.</span> Театр как форма интеллектуального высказывания.</p>
+    <p class="npc-tag npc-up">Режиссура как исследование <span class="npc-circ">партитуры.<svg class="npc-draw" viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M30 8 C 120 -4, 196 10, 194 32 C 190 56, 60 60, 14 44 C -6 34, 10 14, 62 8" style="--len:520"/></svg></span> Театр как форма интеллектуального высказывания.</p>
 
     <figure class="npc-photo npc-up">
       
-      <img src="../media/novikov3.webp" alt="Сергей Новиков на репетиции" width="1024" height="682">
+      <video autoplay muted loop playsinline webkit-playsinline preload="metadata" disablepictureinpicture poster="https://static.tildacdn.com/tila6561-3030-4064-a264-643638396631/sgn-poster.jpg" aria-hidden="true"><source src="https://static.tildacdn.com/vide6636-3835-4764-a634-376335383031/sgn-cover.mp4" type="video/mp4"></video>
     </figure>
 
     <div class="npc-meta npc-up"><span>Оперный и театральный режиссёр</span><span>Большой · Мариинский · МАМТ · Геликон · Михайловский</span></div>
@@ -256,13 +254,13 @@
 <section class="npc-sec" id="press">
   <div class="npc-sh npc-up"><span class="npc-mark">A</span><h2>Пресса</h2><p>Цитаты о спектаклях<br>и интервью</p></div>
   <div class="npc-q npc-up">
-    <a href="https://rg.ru/2024/12/06/mezh-dvuh-smut.html" target="_blank" rel="noopener noreferrer"><blockquote>«Спектакль получился <mark>цельным и законченным,</mark> вопреки тому, что собран как мозаичное панно из разрозненных фрагментов»</blockquote><span class="cap">«Российская газета» — «Саламбо», Большой театр, 2024</span></a>
+    <a href="https://rg.ru/2024/12/06/mezh-dvuh-smut.html" target="_blank" rel="noopener noreferrer"><blockquote>«Спектакль получился <mark>цельным и законченным,<svg class="npc-draw" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 C 40 10, 80 2, 120 7 S 180 10, 198 4" style="--len:220"/></svg></mark> вопреки тому, что собран как мозаичное панно из разрозненных фрагментов»</blockquote><span class="cap">«Российская газета» — «Саламбо», Большой театр, 2024</span></a>
   </div>
   <div class="npc-q npc-up">
-    <a href="https://gazetaigraem.ru/article/43191" target="_blank" rel="noopener noreferrer"><blockquote>«Режиссёр показывает <mark>театральное закулисье,</mark> обнажая нравы и смеясь над ними»</blockquote><span class="cap">«Играем с начала» — «Ариадна на Наксосе», Мариинский театр, 2024</span></a>
+    <a href="https://gazetaigraem.ru/article/43191" target="_blank" rel="noopener noreferrer"><blockquote>«Режиссёр показывает <mark>театральное закулисье,<svg class="npc-draw" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 C 40 10, 80 2, 120 7 S 180 10, 198 4" style="--len:220"/></svg></mark> обнажая нравы и смеясь над ними»</blockquote><span class="cap">«Играем с начала» — «Ариадна на Наксосе», Мариинский театр, 2024</span></a>
   </div>
   <div class="npc-q npc-up">
-    <a href="https://artmoskovia.ru/cherevichki-v-gelikon-opere.html" target="_blank" rel="noopener noreferrer"><blockquote>«Сочетание видеопроекций и машинерии <mark>творит чудеса:</mark> воровство Луны, полёт, метель»</blockquote><span class="cap">«АРТ МОСКОВИЯ» — «Черевички», Геликон-опера, 2024</span></a>
+    <a href="https://artmoskovia.ru/cherevichki-v-gelikon-opere.html" target="_blank" rel="noopener noreferrer"><blockquote>«Сочетание видеопроекций и машинерии <mark>творит чудеса:<svg class="npc-draw" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 C 40 10, 80 2, 120 7 S 180 10, 198 4" style="--len:220"/></svg></mark> воровство Луны, полёт, метель»</blockquote><span class="cap">«АРТ МОСКОВИЯ» — «Черевички», Геликон-опера, 2024</span></a>
   </div>
   <div class="npc-iv npc-up">
     <a href="https://moskvichka.ru/article/people/rost-scen-intervyu-s-opernym-rezhisserom-sergeem-novikovym" target="_blank" rel="noopener noreferrer"><small>«Москвичка» · 11.2025</small><b>О пути в оперную режиссуру и о русском языке в опере</b></a>
